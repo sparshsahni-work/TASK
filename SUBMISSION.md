@@ -2,8 +2,8 @@
 
 **Candidate Name:** Sparsh Sahni  
 **Institution & Roll Identifier:** VIT Bhopal University 23BCE10778  
-**GitHub Repository Link:**
-**Target Commit Hash:** [Add the final commit SHA after publishing]
+**GitHub Repository Link:** https://github.com/sparshsahni-work/TASK
+**Target Commit Hash:** 3f99526cd2f0e98d463b04ba336db37cd68ac28d
 
 ## 1. Problem Definition
 
@@ -52,8 +52,6 @@ Flawed AI-generated suggestion and correction: No verified flawed suggestion and
 
 ## Finalization Checklist
 
-- Fill in the VIT campus/program and roll number above.
 - Generate and commit npm lockfiles using the commands in `README.md`.
 - Run `docker compose up --build`, exercise transcript analysis and incident review, and record observed results.
 - Run a load benchmark and enter measured metrics in Section 6.
-- Publish this repository, then fill in the repository URL and final commit SHA.
