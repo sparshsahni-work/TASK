@@ -47,8 +47,8 @@ The modular monolith and synchronous analysis path reduce prototype complexity a
 
 ## 8. AI Assistance Audit Log (Mandatory)
 
-Tools used: OpenAI Codex (model/version as shown in the client, if required by the evaluator).  
-Flawed AI-generated suggestion and correction: No verified flawed suggestion and correction has been documented yet. Add a real example from the implementation process if one is identified; do not invent one.
+Tools used: OpenAI Codex.  
+Flawed AI-generated suggestion and correction: An early UI helper text stated that unlabeled transcript lines were treated as agent messages. Review against the safety invariant showed this could attribute customer or system content to the agent. The normalizer was corrected to require known `Agent`/`Assistant` or `Customer`/`User` labels and ignore unknown speakers; a regression test now verifies that unknown speakers produce no findings.
 
 ## Finalization Checklist
 
